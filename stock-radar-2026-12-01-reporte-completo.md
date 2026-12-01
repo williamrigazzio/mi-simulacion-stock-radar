@@ -98,11 +98,11 @@ Una watchlist amplia sirve si obliga a hacer mejores preguntas. Si no hay fuente
 
 ## Fuentes, cobertura y límites
 
-[1] Nasdaq historical data — GOOGL: https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-11-27&todate=2026-11-30  
-[2] Yahoo Finance historical data — GOOGL: https://finance.yahoo.com/quote/GOOGL/history  
-[3] Investing.com historical data — Alphabet CEDEAR: https://www.investing.com/equities/alphabet-inc-historical-data  
-[4] BYMA — CEDEAR definition and eligible instruments: https://www.byma.com.ar/en/products/financial-products/cedears  
-[5] Alphabet Q3 2026 results / SEC exhibit: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm  
+[1] Nasdaq historical data — GOOGL: https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-11-27&todate=2026-11-30
+[2] Yahoo Finance historical data — GOOGL: https://finance.yahoo.com/quote/GOOGL/history
+[3] Investing.com historical data — Alphabet CEDEAR: https://www.investing.com/equities/alphabet-inc-historical-data
+[4] BYMA — CEDEAR definition and eligible instruments: https://www.byma.com.ar/en/products/financial-products/cedears
+[5] Alphabet Q3 2026 results / SEC exhibit: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm
 [6] Reuters market wrap — AI-stock rebound: https://marketscreener.com/news/wall-street-climbs-alphabet-and-other-ai-stocks-rebound-ce7851ded088f72c
 
 Cobertura: lectura, tesis, señal internacional corroborada, instrumento argentino, CPU/semis, cripto, energía, salud, Argentina e internacional. La watchlist es seguimiento editorial: no se presentan precios vivos de broker fuera del cierre internacional de GOOGL citado. No es asesoramiento financiero personalizado, recomendación de compra/venta ni promesa de rentabilidad.
