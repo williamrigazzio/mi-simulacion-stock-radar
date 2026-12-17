@@ -1,0 +1,900 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 7 0 R /F4 8 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 263.54 576.8898 363 588.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/RKLB/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 371.34 576.8898 397.46 588.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/QQQ/historical?assetclass=etf&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 405.8 576.8898 429.14 588.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+>> /Border [ 0 0 0 ] /Rect [ 54 174.8898 182.96 186.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.tradingview.com/news/invezz:f35f81241094b:0-why-are-intel-and-amd-stocks-rising-on-wednesday/)
+>> /Border [ 0 0 0 ] /Rect [ 191.3 174.8898 361.92 186.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 9 0 R 10 0 R ] /Contents 99 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm)
+>> /Border [ 0 0 0 ] /Rect [ 54 604.8898 105.14 616.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-rocket-lab-falls-after-fcc-clears-iridium-acquisition-amid-financing-questions/)
+>> /Border [ 0 0 0 ] /Rect [ 113.48 604.8898 239.64 616.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.deloitte.com/us/en/about/press-room/deloitte-announces-strategic-relationship-with-amd.html)
+>> /Border [ 0 0 0 ] /Rect [ 54 260.8898 157.37 272.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.tradingview.com/news/invezz:f35f81241094b:0-why-are-intel-and-amd-stocks-rising-on-wednesday/)
+>> /Border [ 0 0 0 ] /Rect [ 165.71 260.8898 252.96 272.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AMD/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 261.3 260.8898 320.76 272.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/CBRS/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 270.21 193.8898 304.67 205.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/SNDK/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 267.98 165.8898 302.44 177.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/TSM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 255.2 137.8898 289.66 149.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/ARM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 253.53 109.8898 287.99 121.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/GEV/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 251.88 81.88976 286.34 93.88976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/Annots [ 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ] /Contents 100 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/HOOD/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 269.65 778.8898 304.11 790.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AVAV/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 270.76 750.8898 305.22 762.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AVGO/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 265.77 722.8898 300.23 734.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/ORCL/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 264.65 694.8898 299.11 706.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html)
+>> /Border [ 0 0 0 ] /Rect [ 54 563.8898 333.56 575.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)
+>> /Border [ 0 0 0 ] /Rect [ 341.9 563.8898 411.37 575.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm)
+>> /Border [ 0 0 0 ] /Rect [ 419.71 563.8898 536.44 575.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm)
+>> /Border [ 0 0 0 ] /Rect [ 511.45 419.8898 532.01 431.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm)
+>> /Border [ 0 0 0 ] /Rect [ 499.79 361.8898 520.35 373.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm)
+>> /Border [ 0 0 0 ] /Rect [ 443.63 303.8898 464.19 315.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)
+>> /Border [ 0 0 0 ] /Rect [ 183.5 230.8898 204.06 242.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm)
+>> /Border [ 0 0 0 ] /Rect [ 80.12 157.8898 100.68 169.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/Annots [ 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 
+  33 0 R 34 0 R ] /Contents 101 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://news.microsoft.com/source/2026/10/07/microsoft-announces-quarterly-earnings-release-date-69)
+>> /Border [ 0 0 0 ] /Rect [ 54 109.8898 200.17 121.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873)
+>> /Border [ 0 0 0 ] /Rect [ 208.51 109.8898 434.71 121.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+38 0 obj
+<<
+/Annots [ 36 0 R 37 0 R ] /Contents 102 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://criptoya.com/api/dolar)
+>> /Border [ 0 0 0 ] /Rect [ 54 621.8898 92.9 633.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1469395/000129281426005560/ex99-1.htm)
+>> /Border [ 0 0 0 ] /Rect [ 436.4 97.88976 491.42 109.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/Annots [ 39 0 R 40 0 R ] /Contents 103 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board)
+>> /Border [ 0 0 0 ] /Rect [ 196.85 763.8898 251.32 775.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.koreaherald.com/article/10970423)
+>> /Border [ 0 0 0 ] /Rect [ 197.94 675.8898 287.43 687.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm)
+>> /Border [ 0 0 0 ] /Rect [ 54 413.8898 97.34 425.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm)
+>> /Border [ 0 0 0 ] /Rect [ 105.68 413.8898 163.47 425.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:FOUNDAYO&limit=10)
+>> /Border [ 0 0 0 ] /Rect [ 54 340.8898 96.24 352.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm)
+>> /Border [ 0 0 0 ] /Rect [ 104.58 340.8898 151.26 352.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.exchange.coinbase.com/products/BTC-USD/stats)
+>> /Border [ 0 0 0 ] /Rect [ 345.25 226.8898 412.51 238.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.exchange.coinbase.com/products/ETH-USD/stats)
+>> /Border [ 0 0 0 ] /Rect [ 339.14 198.8898 406.4 210.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/Annots [ 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R ] /Contents 104 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.bitmart-liquidation.com/documents/2026-12-08-order-appointing-joint-provisional-liquidators.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 411.36 750.8898 510.85 762.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators)
+>> /Border [ 0 0 0 ] /Rect [ 521.41 750.8898 540.87 762.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators)
+>> /Border [ 0 0 0 ] /Rect [ 54 735.8898 238.54 747.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility)
+>> /Border [ 0 0 0 ] /Rect [ 54 531.8898 68.45 543.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/)
+>> /Border [ 0 0 0 ] /Rect [ 76.79 531.8898 179.6 543.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://mashable.com/tech/tesla-spacex-merger-cancelled-elon-musk-shares-fall)
+>> /Border [ 0 0 0 ] /Rect [ 54 400.8898 185.17 412.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://destiny.xyz/tech100)
+>> /Border [ 0 0 0 ] /Rect [ 344.13 269.8898 375.24 281.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://robinhood.com/us/en/ventures/)
+>> /Border [ 0 0 0 ] /Rect [ 375.78 211.8898 466.94 223.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.ark-funds.com/funds/arkvx)
+>> /Border [ 0 0 0 ] /Rect [ 475.28 211.8898 495.84 223.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/Annots [ 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R ] /Contents 105 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 306.35 550.8898 340.81 562.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/GOOG/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 300.24 522.8898 334.7 534.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 297.45 494.8898 331.91 506.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 296.34 466.8898 330.8 478.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 294.12 438.8898 328.58 450.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 301.33 410.8898 335.79 422.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/QQQ/historical?assetclass=etf&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 292.46 382.8898 326.92 394.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 289.13 354.8898 323.59 366.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 299.67 326.8898 334.13 338.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/TSLA/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 295.23 298.8898 329.69 310.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/ORCL/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 299.68 270.8898 334.14 282.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/NET/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 289.12 242.8898 323.58 254.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AVGO/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 300.8 214.8898 335.26 226.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AVAV/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 305.79 186.8898 340.25 198.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AMD/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 288.56 158.8898 323.02 170.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/INTC/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 286.89 130.8898 321.35 142.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/ARM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 288.56 102.8898 323.02 114.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/RKLB/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 294.66 74.88976 329.12 86.88976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/Annots [ 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 
+  71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R ] /Contents 106 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/PLTR/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 295.23 778.8898 329.69 790.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/TSM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 290.23 750.8898 324.69 762.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 281.34 722.8898 315.8 734.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/ASML/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 302.46 694.8898 336.92 706.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/SNDK/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 297.45 666.8898 331.91 678.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/CBRS/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 305.24 638.8898 339.7 650.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/HOOD/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 299.12 610.8898 333.58 622.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/GE/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 286.9 582.8898 321.36 594.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/PAM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 285.78 554.8898 320.24 566.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/NVS/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 293.01 526.8898 327.47 538.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/SPCX/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 296.35 498.8898 330.81 510.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/GEV/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 286.91 470.8898 321.37 482.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/AZN/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 293 442.8898 327.46 454.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.nasdaq.com/api/quote/RYTM/historical?assetclass=stocks&fromdate=2026-08-01&todate=2026-12-16&limit=200)
+>> /Border [ 0 0 0 ] /Rect [ 294.12 414.8898 328.58 426.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/Annots [ 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 
+  90 0 R 91 0 R 92 0 R 93 0 R ] /Contents 107 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+95 0 obj
+<<
+/Contents 108 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 98 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+96 0 obj
+<<
+/PageMode /UseNone /Pages 98 0 R /Type /Catalog
+>>
+endobj
+97 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261217085543-03'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261217085543-03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+98 0 obj
+<<
+/Count 10 /Kids [ 11 0 R 22 0 R 35 0 R 38 0 R 41 0 R 50 0 R 60 0 R 79 0 R 94 0 R 95 0 R ] /Type /Pages
+>>
+endobj
+99 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2681
+>>
+stream
+Gat=,>uTKK(4FN4\1a9@mMKG*Q9X:6!a/D'.7fu29bf<uWH"@th+kGt%/KR;DRUnG3-KIC<.WFehlh+I4kC8TnIt`U=\3^!VrP5u75<%/-lNOa1r#p2q5\G;U?9R>7$I._0V-LdGQTno9%9D`k=_8?KAg>t`P;#7ig>cdIN)3Bj[4h&a"F?8EM&2R6<O)DcE^+]/KK7'U\d$B:c(1mio>8#O8hZ?8"0IINj_]:96^0aFt69K[pIpKdg_@B(Ok;RpN,DJT<d@fCRJ21($&?).c^od>0s"0poR8e1<"`W.BLm]qC^u9/]lNN6%pG4TK#?qL@@R.UNiE[j!<?Fk&JPh7VS4CiHAsS<+_,%:V6ohkt`\1l'X`&m&R5O=tD'8ci-u!+-0cmeEjHBAM,Bt"[ur!Tc=*UEae(FLZ"<R/bS=DKlg.'b*=i\XLsrZcCVd%*$8&#dT@ej2bf2XTtbs7_5tEi$dg5X?ZJ#\r*-:ng:6q'Wa+(cT2sAY:38*"@qTjojg*GPX?$HEks9$W;4mOb8P3')C"j!tqM5Q.OkCQ28A\`u"<8un_H]5p/+L"4F*5%SpW4]3.Uuh$kpk)K/IG>^,Rp\HhOWX"BL$2h(K?6SF.YpJ,MZEd)0-TS^-^eY5R')OaMOmUOuV7L8pH!B4<_M1mq5\\U+"+"O@:W[j)8g"%1[r)$ubii/"Is_^m0.`*=W7kBK-r$2#jmL>-rph>:\+4c@Z=/Z,f$DK%lacPabjW>\YYb'+Kn(_"OKWg:Rs'SIC;G^6VQH4raBaNmW<'l-(bW#?:7?r_C!X%_35`Q*a%g9Pn()M'76$du%1cDt6b;FX7f.gFq]75^.Er)c_akZRJu;j6^K,NeX`7_/`tS5Q>d'f&PCTNsPg/@fipJ(G6N]f!PM?NDlc"/E8X'T5$3EUlYMChJ]m$PTlu0_(EHT!B(3$l!5`>YqK-hYT$?7RnquiYVi"/%t=<6qL&#eiX$\:U*1P<pRu"P9n/FCc3h[\7>eD)<@.qqB(gLMR6ET/1ObtcJ?nB[FF0"5'A6I8W3nY=@27itrj@p"ioDqUr1ESMj)\5V#[?9+,m\Z;*mHUpCs[sc\Qh]HNYp+h5Y.`e]h"fuJAYBHHd%M(PSX8#<+%3D3b*_@HE<P0cu9EH.1ci*eD/*eF`u.R;)0%cB-(l\15Ge'.*No4n![X*;_"nCQj]R[SDjC]7)FqES.l;mQabfV=A(E-WdZ^J`Zd7gEL%t0G0@^/=_n0]D$Lc+)E[Zo`1e,V>?Touh\`1CV#*3GpBE'L'_&)TgFMD;S&6N`Xg&b8(QU=n5ZW6seZ)9Vd]ci__`L!!K\1;2c$_@)*!n58#DVNL-%lb4"ntQEQ>oH7JL[ajbX%)u3PM"j*CTO51>RlPdI\5&IKZjNbtpe>Laj#,$#-q,#dWQqAG_A`3$#2jD=`cX1Rc!T:C-2,^E!UH?j;e-RV+IIrA4UraM=_fI,8b9*hL925A=aiXWV\`jN?Vj%(#Khr.[UFR?Hl@0npNQLHJ=DHW_agLAP($*WAIrI%h%ea7Hj7:EM6'3fNp!fa7TuZk%E'U4CS^qm8SVHGPdoSXH-rgcg96FKGY4af?VmGR&\`/Uo4@r]]P:iT@fj0]eY$."$fSeKC8F-,*f><8(/@4-&7`]["lcr:URjbdl;3p>WAkSu=?.**qH.>^T*B(M`&H\#pM[<:F.YmZ`PU][Wo*Sj0!+&I4WnI*N]6!Bt)._MqcN44`,<jhZ2mnmC(WGu=?8r0o)]EsiLUV3`loJGi;T'c)CV<Cmoa)/-r!cIu'QapLPCcA@<ZLe-5IPoH5OfODT;+tZR`+Y?G:^P]BK<fFYSCL(!'>"h96P"8kmSlEh5CTo^!(YYZ%m!tqg1CuBXTUj^mnICcTqfe-4+dd4Q:pQ2)j9?nTHO\\K=P(`@d_U[CIe)uT*nk5XPq09%ZU)bALs:OJ'"u!E;CS2W+:t:`W_fcuH#&M<d"!X2nePQ+30%XHJ/A$;WFe<XDc3C'J$<TAahnBj/u4f#Q\s6!+j?Jm-<jMl0"&_kd4ckej&Q@4"U@RG4"+rUV0D<n2]dinWr*WfDQ-T85P&Q*[;:q6#DZ-G%emdjR`u>#m/=NlK9C+dg^0L(IWA/P$=6=+D(Ld`5.7s&?-1(*BB/p4_CL9"d+[Ud$3^h%!B(Ci;^EtRU@840Pdt*R;V3n3],A6`AIT4Fd=n$iCl0.'LpIL,C",Xeb\P2RaQn\lccuiub/c'&>6uXZHl$:ZIQ'4e,eYr`2WYp50DE`omm>AS38g$mTW?WEF\9["THMrL/j3=<BXW-@N[B,)m@VnNNsa0Z=n@Z@Rq@@lLW,Q[%paQFBB8==J!Kr\=0)J>R\iGPPE3V%4rWlqm\8e*ioe@WJ%_\N]NE@f6.Ad;nbQ]VL]=O>6$Uc6Gct(<I@EpM^HfiP&A9(^C#UN?>&O.[_AU%^(Jnp#LTa!)Q10jkSb/-<s%jDseC10W!]Es5'p,j/A]sSF;3:][iaSJV[r:-=.H\/&$QUS>p(=JZ_U@hf_uJX_MoKaFCAMsRA_ZZM:;MsPnkeF3Fi(<+()E^*!?9gaq"<FmO6CiZ3t&5-NBsp*dh-aS:F$taL#9>=Akg+U;?5d<_#l;ts1S.GCm1?I=TujLQp-m3Hog1,2?T$pO$r=K4=sa(R5I8P??kKfXR9EBX1n\SOSp!~>endstream
+endobj
+100 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2344
+>>
+stream
+Gatm;?$"a[&q&$/R$UeJDL%NrP5;DT]X"&KD=$WCg>#u!?Q]uIi<'Aj+E`frrUk[R/R,*8c#0L1O\?=Rl07GHK[e$io`(dKdEcn!?%`n%BRW`cHlUW5,L,B>^:Xh4/!H>iEH4/_:W@V]&+E3DmLgg&cRDQ_[GJlQ_EMnfpE.#CUOUGY_4:F_k)[bIrp^SWPpfO%<\A/>.V"`(VTkk&*_3Q?V,jQdeQk"j$5/V(Mcs\D"DL/uQ%]nK4("CJb;EQBUFDBZ`Cl@1S$Xg&]h2f5Mt=^4dCh"@Me\ld.9!h7r&U^9JhEp!.L_/\ATP]Vd[0e_8jZ^;7pa0nLpVTjg5s47on&ql-rp"B35hO?2-LA\Ku1%eI"'NYdLc_Yn\<:JKesf1<</`B+?HXoSi54*H/u90poD=P=Lp9UGe4nEpDZ:LWu$cMlFhL#*"BIdS+Ln4)t"Ga.Pb-4ip\qr*4_dtW`VhoWMQgHPi"oLLiclO!)RENB`YQseiDH#fc5!R2b8\,MRe"!\QBfo^jI_F=p\a+nY?lWW*D%qVtaP1,%sh*C<<M[E7YB2<RSX[MFoL<>OXiuO"A(tKe-%#Cl\utBglVr2-M2cB`]Z_Ug&H.BDFm(BA1na4s@eKQ2hQ$<AdDH=;R6Aa#"P,![S)p'$k`\`+pm%B#n7hlfP+C%&``d`0iq,YZ8IaP'3gJ:0pMm&@bgrfaQ`?n-<H_LK$ACS8J[hmP7L9>!6kGCN'kI0#5G"A@rb!):!VNkfI-9?[nfrZ^]-rbN[^UVq]h*HB>MO@F@a$_5*!rKDo::R^id)S=i(YE<td""UJKS>G2'rU_dj)[`)5JSX!A&IsJ])3)GE1E2=[OOGVE:Ee3%sMZAFEfs-N)mFi2;bZr&K#)(C>LS5On3hbbmSc*oFI;`cI!0;Kc^`RtmGD"kQ.H&U6KEfB:>Nt6"*4F$$#+SBHY(2_pGUMEd33S4\OnUKfFt!0hS,W7GEU*\XSH]Wu(?2%iSPSJ9lC84^<]_Y(B)YEi>8-RI0]JmlD=P-"D94`h`poiicd)k_^YbV]SA[^`"SC.gM#-R9l0RPi^PATY8F@,_de$HX,Va``gg@U4(cbu'-ME:?0""PV,tSend53"<h3-!Kb:A=4\lAq=:K3;,OsM(<m;XW[d*,32D1QkKARl<k&42jI$g@-iK*j_a_Qp,DgLD8"8*6ndD/G4>YYV:b[4JVc/40$"=->GkQ-q<]7CE(:D5LtKTHC`O&u(Z=49XC`0j@8.q1>m)W7Z_P*HrRUQ87L8VR8Z7/:6(/DMuQ+h%kd`+.\_E#Ue*4a;D%=Q!$aZ$^e+U1X,S1<`M7NI.:e9L$>Zi[Hq1ue/GbC0?0Y@$ZtS(!BRXWTK\6GQN7=g4RqoK:`e8SS\iB;hG#O";OPb$l>!765\*pjeUdcKQN6&E3UX*[JME/@,3?4Hcbt^X5uhuWjVVFFZ5/L_&li],blLaqM9]b,b`X=j+,uXiMmn(!+^^:Z6m)IV^Wc\oaf"j^V)A^T&(e<Ul)J_;8)G#ZVV$70?j<fi6)ldH$nrHG>YsejZajd(q$7U4R.Ht$*!j,$5V4P$0`qR5'P;qKJ<s)-K<4L*i3YCK$Jk!_r&3/rZR^taM09RoLY*?d7OGo/R/2ej@-_=0.[Jr8IR#GbqOpZ]_Ha-@l'hn-JtLlHb[[)mStZqRhJJ;W20uT9s+:X;-*-cYBo7GK/>*MSXAibY';,6h2Lq,Z2(JUi$1,laKr&-VZfH`n9.^aMDGUtb]g?e-6L7ld9Zd=GkJ5m(A$:t`k/H;idFn:47%C6Ab$\Noi6h7XH"(qW!.>BRck;,)Etf(qGVU+ckET^f$[ukD&,1TC0N2'V-&Bp8!rh18i<t4]q*?M*k(6TapX^OFD:S_'Ys`#OT-oEujWr3`n`If]ZiHQ#K#g&)/GD5>;a9dTnFjPsX2_n`F3,mB8VJnk*LYK]1AM:cNI[]oYkcV]]lAU=gt#4<+b)TI<UX%mk&@KM7]B-cB\W\C=@spS^O:Mt]Eb4WX3Mh*rLd0EN`iNHb.W>o32'X<FG]9F4n[r.'NOt1jT"r*E:7$>Q\dBQiM6ZL^GDKJr.@c0'>!&fbT2'IHj/HOk=K0V!&pEu^Ms%sJ9@s#0/)B_"cu-q8fUMJ%(fCC-iNK`ahG*Mrd;%rSN*<^'SPFlbST[XlJXW46ppF=;NA/i;/X;#U[Kg%30$$U(j=f/%qfj.IK%D/)2,hN[$/<j_B90bJdf6XD&C5VR)/^oC-R7pkf:=*%tZ5*$fW7e3of[QHa7S"o:%\uDle1&IhGF%Im3deG8m=9)rW`%eNE\<iI@5Ch@G)U%&9B_,MY0UI/'IU2gfrGJ!U56@K~>endstream
+endobj
+101 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2384
+>>
+stream
+Gatm<968iI'#*O1oOY&0>7/WQ*m%!YSZHT>],YTA(LJ9tP*$pp"X(KZIf4^)MA0W)G+>+D<PjCld,!TS)\0s0:Z24G$_e/Q3r'Uh&CPqt60uQIs%MVI2a?.%gFnbX`oG",9VrK)^^D\"\m5r;(DJ.-lJuGGJ^=5gm`2DBn=Qb^Z[^C#HZP!i3I"'1cqjY69F7INS^?+6)@"#",YLa0R;+Lbb_5Z1XW1RQRu&63Zfh=Vs-lBg`m9+$UIc9aj&bdG2`$hLRsdBBi%6.Em\LI'-cnT76L5dg+di7P$D4I2;i$2-\<fJm&,gtZK-3:B^h=YaAcc%@:Hq(/^pjmUPA'Ug-SV"-`tCoiP@Fnmr9#jqrUBLBh;]1t(R43=1f\Aq=ddiPL1CFDb,@bBOX,"R,-Ng0W_5XX<2gM0\rB0V8X\qI?>G0h8<b<"[LsWeC@"L%h!i?plSdpW.[Sj'P-e(:L!PNlD6E+nN=BqTb=Ysld+[]C9N.c\r3On[(09>nltUKW=W((Nb>1cB$BaS]e@Y>X2j\0,T$2,eSBS]rH(;R+V9nt:i"It+.WFAK)\"52[H5gR6maC+01\:&H#<BAnqt/PJ%bW%EB61N*?N=WF2FA/XEH(2UEmrXhR"p#>\'S08KfR?_WUAJ;5A;pW[\*q6s]':2N!,ZV4unr0YoNdT514lPZ'#4)J(sgjjX#=;.SruA[9O%YB5:[@^D4@lXEJ%;-%FgF+F`D%tK2Hq1'K:fm:J7=m($ZGVUfKKN3)<^6,kL/&hsXkn\,e6<?F=EKq%L!b/s=+<6R;6=O2?Q&2RI#h-"2\ECeq9S0&!)Yq//%`+@_!b[Hj"dc9f,U<N,h?.Q5%:C?-.85&C"B,T(e;Yd$D)`GPXl=u\+p/j*d+^bq?Sf6IrA$,5-7;+S$g*TtdF%m0W0`"'h0pMV/qej;G3sUm,oM@WI1`OM4&F+$Wa+)soYUch**FRXMR4o-&GLRM2pV[I*:617EjQWO0;*G4&Y)r?"icneQmrq$(XFX>hhd&gL@dp27U*Re7p-/.dB!mDFm7;5/mUrGbSoc`.LTtL7_,nD"!N37U9%#/drm9S]Riug=AKkWS`be7WmF_%@\HnHXEL)a36^V]VNl3J9?Wc`Q^on^[aAY9euE0qJJ5M42(s4'XjLu7a-#RSY#[4oB>*XiC$Y.;mq8%&-V+&M*/oo/'>Dhj=p,=Pj#TO$=b/tKe6b.I(`:<MaS2Z1H1!`3L-B=basEV@]$B(iOme9VT6U!231C_]m9s9HmW>.(Y2%GcMIHt%bt$P"^,$!pCkE&/?V%Y'%W3,*3T6?UAPM1fs!nPt]Couum&DOU=pYQF0&"T*\2ceP"l72toN8MrjQKDO]eJ#Z/3b][N]dqlJMrL:!SU$Ba`P$'`&.+\I2oh8HVfYFDsI53I^]Og=').!26D&>#D)KP=QnOTp.^\/%F/0urN/\_kq./.C=$K"XQ69qgE_,?6N@.sEPm7[%OOFEem+WSR88KOE=([f&p:oo>4$.bB8ns:b)JYJ%Q&/MZl1O\-Vf+2Uu9s(8H#<ckXA%Ya="q/CQK&l%UF/9\j)\q[^6g\CZn[KL;?VDYr<-c+Ea[GC;G%SWs5Kha.X<&LVUX%]6^1(LJhP]R_IAkgHPAH>i)en4SlE:j`T?,Y",L3jS?N>)kuYXph;r.c31:"o'TWC#Z9#&$K>T7PlmSt*OKC6ZdE.s&mfB+'Vq[q/WH76<i"^HBQFX#j4D&4/C?>H6VM-BhmcS'qZV<'`sPCK3gBgso*kR'\N'6@hT?unS()XlWT5KilPAE)53ZS)9Jfr_Z9igJ^s"3"a_gBNg"oH>U"62tdG#<`B(#u3i`<gS=eYjD[FH=.m^X]'HjO;t`BM47HQW.6?M!IeNWB2t_ct"8TEQ/DP*$9B@V#:,kej0j8s%!;6iRpq#C\WRdJUc*nDNll`S&5sO9^^E69!-FKs&@;QHpY^]#SkI=gb8REcr)3(m$a>7.YJ`J(EEPar6^coCk8j!FJM/Cp2ZC"jftR-C@\URdZ[dS_g'U(nDRr+ZsrQ#EGM"%Eb.3Z4URnqm5=;Xh('sZ(aU(WH&iqH_bATi4b2*PmZ8gj^p'tHFT)%C6T!Gj^dl<.9>os@iNe)M!itVY,Eb!C$Z4KR-mlfh^J@_H3Cq=r]GMW>Y"kol^d"G\Ws]2KkZbPfNil#h#!l^.Em!s&6>q@f+ofX>'Dc=!SLF8BU`bpNpa@5RuDOeXkc2/0%,`S>?qQLa>+*=#gPF!Y*JR<Bi!OA5<$=k=Gm$UY1DR4b"Ss(,^5[3>o"CU0/+#V[Y%_P;00.I=uXZ>pNln<"6&[e"j-m:M<p8.^%iUc@^>ph\TYa(E1[Gh)Kd418]'96lM5^O*:J,krJ'2,&$JJ$D?~>endstream
+endobj
+102 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1237
+>>
+stream
+Gb"/g?#SIU'Sc)T/'^ihB:s+)&h,9CEgNRPd%iPc(?jZq7]%+7ZD^B9]'\,<;#ZWK8AVSHW!gLniKt>TT(b8(3@4ic035d,$\6hB(gJk)*%#`7Ic#q&41L`$^38.TVXP`7A3UKt&>-`==q0P"3qt8\/r'fcE%-:KPZt*`8Z/CW<<4m]bV\Cl==0l5g#<'BU[q_Xp$H#I3fT+#rF_Ei4X"95g2iYZ!L$l\RM!:-'hN>Ek\u@JRb0c_So>m#ZqhR!,_O2t@)D.J>]X<&l.uOJh)Ff[^Nk$#M5VDoL:cb:FAgS[.%'>q?K#Ppg+J\jM)!#dga"6F!n/d">kT$%nW:Q,nKiG8-Xehp#F,:Q"3*!ea$RYUZWAh!NAc>d-a;?8N'ojiN'D]E?:7,*eq^Z7NU#r6K`Y8>k3Gp3$6:^8Sm'3O;>,11UVOE39kb[8j1t)"mNR042[bTeZfPJEEPuJS8M>d>bG-"di+f.c0K*h#dOnMD&=&PB2`@k[*DFf$#!Rb[&F,hZ>PV1E`)d<G`:qp[8j@"K.jEZl[iO`-,0HK$.eu9UT+e*BgL5snC4ti*-^_pXdpl*+rCAc]jE,h@1?RWJm3hAIpj2M`Klmr0XriUFBN2R]T"nB/%hYO.65adl[Y_5BH&/E>.Ii%s_]AUa2Uill*6`3X^EFZ*[6hIq\$i>sQODF*bUhrl@[6/!<mA'oK+1Q'lEq^gNF%O_0';6fMnJa&3sqTLm9Va+Hi*&Jp`b'Qqd6GkAO6r8rX4&Tg12ia_1B5SSkgR#I>t)9a]M=sQL^6EcPl,+`j4mW(RN[AX2u$prhm'E<dr4?+G0'K<DGmS6ra\k>ue"34L1tZpSo\jSnKdW*c3I.>gO/,,=9NN`g[2K4`g5AN,j17qsFEB10UA>]d26KFub]$,Ee;4E(<gqj!,H0\%4ssm3GiefF]h+R6--:aWHBcDnJf+e\N3G-V0-.(5+h7?;6sE_Tkf[f4OBLGU9<s;_E]f_q;B0]mMmeoh,89b,MCP.EY$3X2k&j9X9"fVb<OD>c>DS\ok253lTrA`B#NYmZ+K"XZ%5e9*M32"f2>WSR]!'W7A<dC;/2A-ibV1mV3IDS%'gaaDEle$e/Eh%+qG-.l@fCmA^r.OL"t"S(e)Ga>Ij4?E/%rB77s'L0F(C`&W8@TPu:&dt(.b>fb33*UDO!&"AJdoHqJdGDRrPQ00VG0GSA+=VIY?N5B2H(@AkNrEU%p3md[-2!$;8~>endstream
+endobj
+103 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2700
+>>
+stream
+Gat=,bAu>s(>\.(mU?s'.?.#!:YRD=<k;1=GM/#*<ScaG"@=j`OAGpT*W,0c>k"GB6`#uefoeo<\Bf6AAP<\bip^#]7.25]oKu;l64Z_HL]&AZ>grW0h:Hjj]lGs*a`,b%:=#e^!]Qim_l_eSfsojU0VX?(g+*MWNHh@bCZ/tPS/,#W>^8pVXe!<nP[!]:-`?N%/@<g(89)DKKeW:d\<Z?=:0!lhhl"f2TFEQn-e;^q1+/3N3O\cC4Zq32J*9;`dZcDBCuMHCJNX>[Q"`?nr<8g\@7*qIe5FE*Oqa`/L=W3-Cmji$pA!&M,.2j1]=U0'FSdHEWjLG_30D,>Ki@Ai;PXA@qJ9s&$Qi=*8<rY28;5N\nqFtqd^li/U<jiPO+U#eCME[jQ3dF0IeLZDR'ts<]G4.jR$hBJQiuX_M4'+:%/Mf%.i>C0EDGcY?p$-[p#pFF24r^B%3_S1X70P#.ORQkUf\k8WV1S<&H8'Ij0MULe`4bja6Gft6PWV/'2/nDeG)H[2tL7B>n8,OL@fR_s,-^6;:HOR_2rO(Sb/#aV*]#jc1PNo*hUHoBbD_%Hp&RBSWDd4s$rhK*`"iq(lj*nO3>`4"$\-MEA*aX]H?Z.p1&'mksmSonfs"DOoIoLGS!Be)*RoRH543fb3=%WrtN;.?oqPrC+$i'(JeF$#r8HQBR2k4m$LPUlV4HUmT[_[n6B_iS3fRXb%Zc+7A&+,Jm*7?eUX&'$R3%O"?jG;p5<sUCU2Tr&DYFN@9:oB$oWM8"FLRgOu%jN?md^,JIqnBM6TaTBAnmUH?;(5$M8!CFV[Ym]OGK9&QC<?,%Dp,AD=e9r*X2<J6`@Za'EKPk7[`^i;pr*]4/P5$h'aM-\.?HdDFTj4ka":@UY<[U+=Y-lWuPkg/fuR?q<5KHZ];&lh<Q2h-BX:\+q+rNS.[RpZ^6iJ>oBKV+LcWLT*^e]ip[Y1?0XNPBp98C_.t=fUc>.P);UkR2*0eeA,&b0(>@*Y[Yg/oW)@mOB^WYW_\*r5m+;1(8/)G6$]ah0Uobe'nH-eHam/DX/"G&c#"JHY/]/F4^Yc#`XD^MI2#4$S;R[?>rR=tN`Sq1kc1*1,jD=t_%1KsVeS%I:*+X^R+%>*$XqnXNfZ+q1\2B.WL;a..F&7rcq:I#_?M2c-jL-o7+OMI19c*E2f:B]iIYU^bXbN\j;A8MgC,3lFq&=T2bWHEja4Aa?<6mA[NM$Hc#kTK&D"7PO+Yi9bmIm]]A)Wd:2/$\6SsJ'69*1l#Y6R;SV)EEq+UUSC5r.Da]>.=]7;?\ZBkE?IGjDNi&Vj%P2.fP3tAFLft2D#gIkgo3eJSA[Cf3PFN2`q-P>E7D@IQ!JuE&XV4=`P#jl-Nn<MR\"t*,n>?e:H7tWpEC2J2a\W%nn-j1[VUDkd&:+Tm8W^l,Jn`>*J^Slae`M-/Cmm%D?Y9dh>m@-=fW#`^/dO>r=2T+Me#q3sUG]O:WUas*18c5X6!F*OO5>pm_+'et=N#"EMj@U;jMaEs9n2Oa5+J:%=a7^PXi?rg@PI(`aWOO'9nCf'@47V.*-]X<?:"YI6ZTq::NF6'Se6ZfSoF0a%7j2^V<F8m6UH/I5L'2%6ckG7+;n/8&LX^S0UcgD3W.4MT+eF`bI4u^c76R&^.YdJ"eDH.:\S7]TKp%^9"%E>tR,*QAKT./bnA5Q0F3QR["r!`.R6Ips_(]J$\gnUG=">eDe(T5]B9M#d\mFJu2oq.(&""]+b.:e>pAtg8Wd[1)(H"!(b/7s0_]n;#XEE'l!&Xh9?[*ti'u%+b5++,TZ$@d_$PLO`=N>&RlrrE\=D_1B`#AJ+)G#Y,7_DpkMkg`^N9sj&oH$7GRS%8]%eb[`a(,f)4BLF6"[B^W:^$iu`rLcb(fVYNY81HZ[/CIGgDU`SHCm(qKW,PqV=q$[X.T_3?a-0C/uMBA&%bf[fp-54*cd?E_r[du.B'U>a.n'G9KE>aZ8Ws)b^;;OFlgcJ\BH\#8b!5KXRo2r'EB,p=God?d?6-bcL"J-#G!=h*d+KAnIL.,8>aiH0H`geR9DpWZc[L^e<^QHK4%2VU"1#'6U:bhBQ$Ye'$<,ip2>H]#k10nWVFf3Xsi_!VBb0U(^A6;,9%]!NuouGdDr<^oJ&%LO'!0!\@]Ojeo0NV;@h@rmfd=tf,ZXN2f(bA8pR:b9UR8N*X&n.WlKaFTl'@"<%ej#'\(:-<#rm\kr86fTn?M$W!s]aP_5,u6-Z.4T>ZZ?_0)reKf,I4^9IM:A'Qiom<f4Y4*7'GD6Z%[ablGDgF=&[UCfoFCN)@+!RQrYT[U[l)8AiG70f>OF=P;`;$\&?K1rLb+(n)J,p%6pUpE<EPAqt4@gJ&`dn(5q+%#EuF2U2rBMcZnX'+1LilX#>C?&kgX3WrZ\!<^'d"VDa`<\3)$PT=GS\P-F1UOr%FImi.[<)oERWi(4TelK1cUAXMc*_`d>d;fZW<PD&kq:b8cn?[,&r:0:f!RT4!*$"YlW8'[-t<HK4Z@TMJW,N4OU+m5`c^$6Bf4dL?2nVf=oE\(n'fB:\VGf5gmRmYl/U[`oEStH]4%o]I2?_JOqhg;04t)NEVFl$ikQ,BYE@a[5a,Lg"i(_^"i8o/(#Cre&24m9D$ul)L3GD:cq3ebB+or8Kk3ePS=IUXDLdo^9aHF7fE>36di.GMBSr^ZPd>1;;$&8b@'V<+lPS*_rr\Fd=$Q~>endstream
+endobj
+104 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2685
+>>
+stream
+GauHL?$"a[&q&$/^rpTZXqZ_gW"1scMX<B)QYcJ,D0E8I(Pm_iGX4Rq813+uIm!d';-'Kgno3\?=lKZGe'ldp@*Bhm`VqYD(jir(_`'<.'=M#J3$"f2nW)EV?@726f2mu22P!6gg$E1&4)b81`9f$G`"iN')%E<bPXI61HsuQ4f'o_0Zte\%m$dUWY&l!"e!5/5//N,4FoupJQkcI&g)nK4<gI"`)1GVTD+-)Kc5enu3Qm(.KlmLk5mk(ZQgBPZ@sKCC7[&u&1Rtm_c2Ym$O)4>>4<.5kE-#.*YoV#HI_lHN#)3lg,9JUh6gs`'I2%M".4igb2!Y.-s5NJYRdm>1k1Q`U1c^9DA5&pZ5UAoch3fq5Z44;=(N.3g%q#o]O1b]bfgZJ;s6N2_]AE56]bH1IY5ZZeP%4n:S"oRZ3m_MXGEpH6mSY5ZXj$!bEKsl)RnS/NV-Q_G3EoUgh9+@Ona+o9:k8S[jH_g:Y(R"@K`QMN9#\6iCo&#RG9"T>Fj;P?@'Y\IMU4J6.r<&0a@,o%-Sd_o-1=c`Yb!E0fC4+c@=d`e/ue=BpAO3:[1fXK?qVLbcbMXp>l1m5>,9IP>*A!qD2jiS-,?Nb!VlA)En+&Ii9YC&cS)TJ2J^.2O&C@B8Rt9Ha2c?Fp&9EY`RbhJdQY30)LtR2<_/"mJA_fa!?:A#g^s!?`X:#J@P*:fj7+fuIXmQEanR,+dGQAh3Vj415Ma$;Zc2;pd^c+GielPl_Ns>OS=*O>6tNpt=6VIB!pi/hNLBj2R&d[&^9K[K*_'l1fSW^_":/dgc5C$ni1"80aJA@E[kh3u7X2^t2,oDIa<RetP1qjGPaZq?\I(Z%phM26f#CaB;#Vj`&fJuEVl]lB.72L2Xop^ToP4`qNe@Od&o/UFQ/[lXE)[NU.idZHfEtDTYD@jR%%$MdW^DH+%U\G(fn"PC*CkB(TC>iZ(0JO,3CN.[NMGa;)NUfF:5t_E*Ypi6>5KeI?M8#2p"jr/m^]@g9B\!@4TAYXf3h:g#o?A3#d\qH(K:b!8*4(#j%4PHk4E,+MO3Ae4>5ks_EUo/N"8-hG3,UbUXd2USAp6i?$"6;hsR[&o4DfSXB1.<$k[B2\tC%)/`]ZJM":KO[cXtse8$q8oWV<Lfl8j)UBk_=<3%mIa7^IH<s0N(BB+gVU9=IC!*OrBGV4Z*T_2`jLJ]6>"f2ek%Q9[#;`eh/UJ8TVmPU]"N'1Xm6Dj8ANPr:hHdN4&&ks`MA)\`;$i38.$>FXM+2HQbPXI>p&2j-QdC@d%T<$>bLOB6dGHsWs[FhWBFM!cedt>#DS&@)$6OWC0Xoon-gC!16I$.P#8_\8FJ<-6.4GijE`Gk&q6a+kPd"WO"@$(Kc#Y:MM3#)33j-g,,Go3lCd<N<eR;q*,3*C'_#S]&P/<*20)")5)F8PCnA]tML!)d<EguWOr!@Fuh/L)NA?$Af!12@gIJ4_sa,4,h]22?/qGWh&CLWT*[pc%Z%.rL[d!C,SSEZ%DEc`*\J\i*^QKtu)9]N>62/Vg3e`QP9s/Q\-oWm5IiH%f^3A@Qi&mA"ZR1cYU$!#A(r\S,R-;ah"Or/NY%B:3`$YQ-p5j(c))5Z%QP"1RLW&rrWB[O#*qro^K&qjXX:#(4p2>0l9&1&H%T\J^qpLSN8hB-f48AB1"aP\@40E<A/lS*N':'2(tiU-!/YKu1JWjKj$,AsP(VUb[[(#3Q.W<ta48%(+($@^R"4P13PS2_pIOkl&<gFAmRD:[jpY,lAZ?!tC5Djs>jR$TpKMOP-@[JJ=XHjGDq(O"TZjqdaZeWrr"tr28uV7!IN"FpkOeaO.%%#73i/3&KMa,9e0PX3Ypd=!N#b#E&-YaY4W%-clog5<6%t:i<o"6I"-C]!QD@/`g_Dai]kq7rCC.Wl1&?3OrRRY(SIGfI=?m(NM8mBetolr;A3URU2*&T%ala)=8oZm=&/5_(88.K`I_q<]%E^Vek3,]B>uFG7gosgp=,kB3^])#t>E&&IN#<b3>QJ1hqlX\FpTn(rJt>8M-NN)?!`P0mmF^:',JPY4SO-8WqKCG!FmOY8:9dF1q3559193;;/d@?6*I>p7p;*87du!cBflCGJ?pO*IAFaSLYpBUfoSoO87VHlS5_Gr9k`\"t/s%<9j"mpa9"T=hO]VlL>u;`Vj?@Xj#hqs#9Oo2ER?&3;IGrLM#40(!u1#UJ^?D,2Eq]2Bnt.c:_I*I@F`iau]*ZV8"RK.XKWCd&%(0pFr$_E4!XR8qIJ5!GeP+&`^DIgY$>5+.C%#Tp85#Qdnia\\0iL?">38,%TPT=5&:hki_(j@d3+dWc+Qpj<n9%]U%Z+9Wd:@lhCCl#J+8EY:GQ53D>P-%GmK`)kR"N'Q]T_mm*MhCaI27D/?`I=rH1BRikr?Lql,!Z#P@A1fP77[jUO:i0-P$r7%b0m>Ssnqr.rh7<`("C^mpek7o_aU`bTPVu7hXS!(q,[n-!DNt_od^/;sGJc,u=?<%nN*sj%-rKaC=YMD=u3)^V(';;3?;g]TYG4=)D^k'%IDkLn)rZ]Sr4tG:^S_sBHpni_K:A?s\ie*UJ-*Z8E.Tt-QX*rj[>;o@)N!0&dj*qY:e's;]h\eE??!q(ZV,r8+Mht0sSrbd?S9\J%9oe,mPOEQ`YC0fbnb*AWX%@**ZG6\&laj:($P'cg2)ps326GPirrEsN5c=~>endstream
+endobj
+105 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2696
+>>
+stream
+Gat=,flGh<&q'FTeC0.qK-khAZCe)=UU=WH-sEC:n4OF.Jo(U'\/X@nrqakhJ06/+[)9_A.&!h*1:+".V%,[pq&Q>#V_\Z4]@?5qCdHlCHU+oQ\sU2-qPmcG*"HXE*k%,j:QD[]"'EugFrA^ZV='FHaZ^a%V^!9"e'SCn9=:WP;j;ds&%aGLOWmFnLLmWZV3Q49@6uhI2!)kg=ufCJ^S@W2\,T1/cSYM0)tYLA:Q6852b#qPlM(#*gZoh;GcDS6kq"ZK+rciIc3fh9QA%4ISFVAOOk:CRp?La0R3eCM.]e'Ffuh*_L!:h-iGG@tlg$Et,EL\\],ZM_kJK,Z([6lBQ]],K8Ms')H<+Vc[>Dm8-D+G)SSS7ZEh,W'<bgJ8d:#nh!/,ZS8$T,G*$#N"Dn%H^UVU>F+@hUjf:@(tfGb6[C%fk](a+-_&uMO^87K<!^d2Wtoget>%;139)]B`rLo5-gfM$X`O]ubhs&?-6Q%^\c^.m86CY@ORPkW(%)fIfSePTB4'uMa'_Y]jl$u7_3L=ashb@iM4<_#/3LQO&:<ItIL9e@5*,2t#o"RQRcWJXpu_h^3V,Y`$X$<&P&qKRL=(?F1Z0>QD`-F3-X+ZZ*23]DbhY9j+CaS=,6#A`lWUYM8:3?Vd@kQ9X5S'K;t09L(;W_A1oF5@B2:Tl-YmjTAeZ*5@tF1en/<$"#Yb"rgbAQq:G_P!XI&EsIo1g0aU5ON+8i!Z3f1(MsgN;>"2#SckHQF!Cp81goQX>,0n&6(b@E.BDmc?j?a!hYZI3tF_\\^fRJU2na*mmUf#]S"?9b+?Ik_!%$H$q/d/)4F(U2P#KYR9)!23V_=&e?2K^2Su\`?EuLuR36-5`(EHUDtb)/4;mKAEnEJ1X-la?W:tlq[>AgnB9:tUcig'lQ;`Jo5s,cq(iIjDeu;4RTh-P6+A4-N!Kj?M4tqR;VGR1,Z@'8@8/7<=,gZU)%6<hRZY$_/?iWgjh$OBH6jcl(q!N;$SMj1\kU1=%5Y29a@kKcA,Cc`:!Y>Ve#;pqVs"r[ti`.5)H:&#`V@rKK=!7-mq$1=BfQnQ*9.Vr:1VPPG@G>mhJP!R^a0H,PXh\G6^LAd-50ocj7s"75Mcsp]og[tFDtf]H=A+F_mQNlE`gqO.kRS1+@e)3uG_lW3ZEX*Z.2\opp1',o@ST;=R"tNB+^,RokXMB);SnN'O@N2i63nO11$]AX'soYq*%;PjUfJ$:&-?OSLsSscW@dcFabXDsMN*8b;C/gl)/.K@p)%&lbUU/E<\3!&]r$CpD%?J_HPX7U&,u@i-?qbe]amjc_:<AmqJe8*Gq2rco00BoVi2I/"-f%O=l5OF"=."Zk;,3O:9#KD_3Gb1Gp5?U#nCQg0^A,MB)cE>]C`gMqE>,XG@usg\d&`ZPC8#Ybd:/p5^J"YVGF3"S8`J._Q`QY@8RjSM*/6hS7[>!L&cUS<4cTaCe]jcPDmBm-7:0OH@K:!GK_0ZFB/]p=DF1(Uum6;[66O3`s5Rt+[[TQKZmDa>9F8$E&pht^9+Ot<'=>D\\do8cW,T0JKfH(k+s3_rUhTHCfUNPR[m<0c8NDBP5%q.S+R&ffCVJ:Y#'15R;N<pft&i>/p+U6S6*!.QcAt*[JM>B]jU'kD3KDQL7:p5$1d0r*KGg9,mXVm/c&,B;]ADnI&Z8>B[K=8]1%3Rq^n22l8r6Tdspb49oDp$7.\c"-NX<N+Gm1JDTfC:S"Y#.JX4n=lOB;OL'3q,Otmh.Abdu%.aV+.&C;l"J`$\[0APe.%aIVA@'Q"M?jD!SAT"iTc59$K]!.;kCb24m7=fP@86N7#!X=`<3,`l2@_pkCcBODu#7a([9mFna;6[smW`GMV$hka)$/J.45Fh<4hB&IO)Z?h-T0N>Dn!=n]`i:@,qNMm/N&+ABB`^VLn6tn'Z0Z[d'8[4ujpMgX0o`^DK!'`DC;@NJ$9<uWmPqCN@d,nZ3uqM0;dEJ;Otla?DEqc'W?*1gj3^QD2LLc'3!AI/_G[lK`3P1!'lCPC$]fh;(7"#M!!i$Qq50jhROc@V^V>-bi_o422sam4]=AO3I)l^AXJ4m3`8qf6g)HXMc!+h!>P>D99cpM>r*7)#an5PLj3&EOZjLquorDJ*q+rM><KSn6_Y*^rDQB@!F$N]\HcT6c[El6+FMZ)$m`5m4Mi'dr1[`Y5*nur[]*<3o\Q1dEi*ssMm#mt`5IdATW[e0IYa*:JA7E.qS+!L$K?)`%C%-*8(gKi(DQ[;Q=r2h>-:[\40"A5JVfsf;^1;+:RQ$(m>1BRK[1PR[EJ\qQCq*mNY@P)J\%h2<J%NJ,j<00"5fKH(0,+6'mHlnaMtekiX')_TB=*^ObDIrX*<Og/#msh8QtO9HC")i_5ZRXXDI(2''%#"1_.2OS7Z'!.L_@iHAuTcgC8p9[)CfDdR9Tbj,e;.Y(+.'MB<H.H6K<c6\:al7o*sBB1RBE1X5_;>6Rt$AZh9Wb2Pf"F3FF)KLIJL1f\7Zo]D^X"W#`4K(Z@-#9/%"1=eHVKYE4DV6h_oZPNP..d(%BXU-4[.4WaRo-.*5a30q[WpCSS?>&)lX?X85-RA%5"cMsoYY$Zcqj&GuW,=:(AoW$C@$=(SIM?Y`nH<f@Md0EZ"$_M&F%=?('$[snjFkH?O^2E)pNL#BU#V.ihgaI)WOA[_LB/SVh^6,5/(S:.TMLW@7=8rMG3<Wj~>endstream
+endobj
+106 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1670
+>>
+stream
+GatU4gN):C&:O:SoLi(uC(-Q#0(osuQY\5igTXF!`QMAHc"rK[8r1F_p$!&H7[1qtSj4"lBr7e(T6"0\.!YNac"EOISB[^N8V&Xa4TH4&!OEqSb`9CZdH?Wi5et'N(e,[o^^FIiTmSu>\TAW_H8*ONZ+MEL1m'hKW-,aTl=pcJIBV+?XWYks<Mm#RH:\_#=dlOP$EE`<c3'A"U8q:Vl[-=pM+UP$p<2ra_"d?1:Z-OY]-T/#NX1TXP#!e/#.*4Ff^!ha^3l=H".cL7jD*='T*5#hlQLi:-^/U-CPWT!dh/1>NmGHO(nBDWi<f@)=-G8lhL3B`?sP8+E)i.,euJk8'K52bcD?KcA^Q2lA,N?/-?p4XbBqL>EKRGIDBL?(ftDj9M\ET=ikf?./9Ul7mgRf'F1ZFS@=H+8a:"r(*0pb=]#ooZk!TP+q,Sk(<mObI"a-u@W`O=HXjtV#SQ/PO=O4P(F-GcpTuuIq(WHV0e.]bM:U#AH[-9@%W!'jP=QpIM`"a)&]P-e785%WaM2KO7i4I5tj#crF0)79T'?1u;fW(TgaduN&U)iGkb/=Pd;qe1H8M$iN[FUfK9_&Yg-G=MrEEoR[1"@_A8U).h\16$#PP2'>3^Dl#:`:1fcrZWt=dg)%<i<aqT6@UuU;B2,3`d[%Eu@c)j7N?7]Jm>Y1"7F_1TaD<i9>$BX]4cSiXRWk<E$J2ID`Q-032gj-bW@j^[l7@'_B65,C)9bITP=MW).9.oOG$G%)3_iO!.?j%unO"EXQ`\<I*#SNce1o%g>DnCC>H8.'drS2$3GMRnqE,#1]Ch<G;fJ>;8]*URH5(l,kPeptn^/Ac5V4Ah#`Ahpm924f]'[ph>@gg\r==]r($)"7->*=rFhrPEo>'/\HE]*#Q@VVN;dtEqO<fPhL/AJc'e2D`=l'=JW5t'6O@rP:']#@JU>0O2ij]F<27Q+k:I(e/E@AUfD%"&qa$,K/mQFbWF-\N<5HnH^T2`d/VFdk3ZE6&%'&6D)b#02n%&\+#,O_-q[KSj84>XWG)E&oe*Ap&$;ZAG'h!mm\U@6](6'=:="Le54Q9aN7-2b.,je7[*`q4iE27>rmKVgTef_LU:tQ\^CN\6eL>5)5@E,?:_NU$-tmRM+po;dTO]T%6pr%mR%*9n-n+,/Ks)ma&T'-%6GnkZ&>?>&n@9d$dI_JQ2@@8;@F6S4&+t'q,&lI,8Df;V932fD1CG"J&<M_9F5aM@,m^=W+IL^8_K0jDJ+V@F@LMG.W&Veh]Yt%!+`i1m=l%=)=*NQWgfUN5+c4.O\YJWo"S4hf!]Pm8&CT+ae*B4M+<mFSg$2CN=)\d4oN<fJhWE&4gLd5[2@@`W,(l2S\2Z0$pDdR;X1;BoC2WX%@=dBY,5i:9J/u/STgc65l>Gar\pJHZY`M.",D,<lW$'e!5rkVK^0n\*gl/k6H[K84>At/e8b[WVA4oajfoUS$"Ljhh;-.h.B2b:m4Q;.i]*/qfF$\bfh+^7LGMi)^m/%<uD[R7U92W`o3pd,c@'qqYY4fj_6d#[%$5Cl<N6&B%4VWlO5)qp2btXV,\Nc-fK==-;:Ad6`K#i,-oh")G'r9(=mAR:5i&_Ki40n'!^qL`S'@G[%j/1U_Lkr_kHMHA'Fi@bfK!5lmNrbjuI/i\rk?nU'm%]*+rr?BQa5$~>endstream
+endobj
+107 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1747
+>>
+stream
+Gat=+>Ar7S'RoMS3%kH@J[%Y#e>7W:Xkh>`ob+`ILVD+JmBDd&Q'.ZF^OCt/in-`aTS.ku+XQ],kIXQf&E&<RJ+F$*Hk,2G'PIdD,u?L/0Y`@Cq5`tfkl5jI#"c[%Bptmn"A[l"FLqm8Gm0GeVoEXBTRgAr(d;O8-aW.7m;F]Y[b52Y4F%#Nmk00g+j&^M/n0-0#RF!o?VbXSiSPDGE?KTkK&PsX)poG\qrW2]I*I/MAc@CUrDMZt>O(/]90?(qn#"E`Ln]^0i!BN6!BU8nE=WU3E.XaN-]%$-k:rb5,t[f`+X(R*M]jAtomf:p(PFcCSe038VUl;8NM8*OCe%9[n8K0J-(OopN&YBD(ieUCj6l(#rUV_KO9G1^"/Q6-S0A=*JV(p;'ToT,0@"M)*+X^/M0EARK^O+I$qM(Z^^-LfNWWX,s7,'cjmt087cGG,;\JSJ/g:\hf22ZGF7[?%h!_Bc!JRWcG<fOY-%!'[9aL?H=e7V?c+1$kB4m6lNB*R64!4Tfm=F1@p4t-BSDND%YIAF6\P0h;&uBpt%[c0"oT0`a:2dJ_f@tMUMpF!m$'r+(K9Bn$U1+a^k_Z-2CU;[Fg@)1.4V&`n'+uQd+ArhB],:$6pGfQ`lngVYI#WRJpPjf],U,A,F#FI;S=Kg)-mGRq)>/.Gm?bB$g,)LtN]]EAp>2GZM0qPk:2<?+gB$hHi]\8md0r"en62>c>US21DIijl;QO's!KHmn`R2H#WhC#A%=,'s,J3eS>u=:dFbTb4]#%iRfOGFN%6qB@2IB,+.0HjYYnfBe:e582V/WHuo<(!W"fXf[Gc?.L>hS[*XJD.OPkOOQe/bu&^r="8iXIG-fa0(l]WZ9d$gbgQ<F6*F9T=H3ANjq^e-:7t%so<C-_aA>LKX1W'DR\2/:1Z1&))IU@*tJ;CW'na8clSjCZJ&&Wi-4P]u"[:XaQuYMc*_BF7Du_^qtmo*3DHLS3@JZbMmQ+fXJ^_Y@2VMehVq\79q@%?+-Q.!_H3]Q&ELg7G5(sgSk[\/9uJuS^1:Z$M`0gGU:Lh]s0"tLC9`TDCS>hAPqY$ET<7gP\X]"g]d+WIZKC[K2"=#@^u#>l>S534\<:O#*l1+T]03b)-G]mk+,Zd(iS;=T9'"/W_e+4@#6)XM"4EbKu=RWpBmtD4BJr!P-8g1PN4]lSR5A%;`%-1d7gCeU9US!W,gh8WiVGr&Crmr[;+PkK7'7JaO5=5E`;91B]PmDC=0'k/Us9dO-WQtB<4qt*@ipS0FDD6$!O=QOd(iR2I:+9TJU+nD/K;iTt3`Xl9SCD<'pU!m0#5D_1`;&c+[Eopag2Ti9YW%=$cf9eQ.b`2@0h<*%>r@#Mo3pl%:h]7JXVed6ZSr,!N$l^9<2*A.s\9'2IZlGNdE!7Kn?iS#7)KP!F_.QnR*n%[S;GP\aD\Yc-l;E4BefjaM"X(TM=eXWH#$"eg%mR8)NZDa_C30<[_I-1Ne3FS+!ANSkQS3Xe>;:O48B*1kn='rtmC+M.Kb<,DjQ^.+W&mcG/8[\q6i%L<VXAJ7X>4#Za62YLIEi^"DAJHdbX0n+=04/J.=I\>A:/&j0@99'sD<ph4q(ssHN\2]@cClbrH>fd>b/g`IZ3Xi-qY^8s3W7RMV@e?'19kR8#@aHJpE/A2-ol`D2>DoIqZ`Y=b[/dh)*?)H'j3S3SqksWs3\GrfXHp8n,VE>ref2!&)YQXs_c'+d8Sc\i@YF+TBXLZ=8h1E#Kie9T6X8=Q~>endstream
+endobj
+108 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 552
+>>
+stream
+Gasak9lJN8&A@P9GfP>22GUR2/NrW($&"BO3VMGn'C%'U_fuior-B^C1pio.aAN^fAtIo#-tIAJr&"t/>@W#VTQ8O6<10&N5N>,Eq6<dikH;b;b0n2diZJn4O:empj;D\;[@>0JTPO\Pk/6)=0XXU%>SgB@MFS,Rj^2`*0C^KMjRLWY`%`t"J\X+rW1*c9:aajcRa!F30ZS`mJ-dj$Z-gWDhh.B6kbB09.n&]1TY<el'$1\B,7[QNA:T'&N=DK=BtWV[DKPa%/S`&CH)c*jXG[$/ji&H#*gAj2V4:64?KL21m-A)c-W+$(DoACc1.&j<,4mDmPs%X3g6_i+8H)[7n#%]tn`Ms:p3:'_BBIs\i8`0U8gee?8&'+>Ur2l,[h>3Q22#R-'*NoXUR^j\9A5-fNHKn\_Hl6^*o3hV)9E'(7)q"U9L#MhE3qhUY6iiSLj(*tBh?UZQJG`k*C<Q'q.u'k[=?cEZMJ3o]/@W3rlN[NMl^QEN[.i0SJ<XV>3iRTQ8i,E`H?0Ic'(rC`eF0Si+2Z0P:eI/OiHN"J7/Fb~>endstream
+endobj
+xref
+0 109
+0000000000 65535 f 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000598 00000 n 
+0000000860 00000 n 
+0000001117 00000 n 
+0000001194 00000 n 
+0000001313 00000 n 
+0000001558 00000 n 
+0000001811 00000 n 
+0000002060 00000 n 
+0000002286 00000 n 
+0000002600 00000 n 
+0000002848 00000 n 
+0000003102 00000 n 
+0000003363 00000 n 
+0000003626 00000 n 
+0000003889 00000 n 
+0000004150 00000 n 
+0000004412 00000 n 
+0000004674 00000 n 
+0000004963 00000 n 
+0000005226 00000 n 
+0000005489 00000 n 
+0000005752 00000 n 
+0000006015 00000 n 
+0000006252 00000 n 
+0000006484 00000 n 
+0000006715 00000 n 
+0000006955 00000 n 
+0000007185 00000 n 
+0000007429 00000 n 
+0000007667 00000 n 
+0000007899 00000 n 
+0000008205 00000 n 
+0000008449 00000 n 
+0000008704 00000 n 
+0000008937 00000 n 
+0000009110 00000 n 
+0000009335 00000 n 
+0000009568 00000 n 
+0000009829 00000 n 
+0000010022 00000 n 
+0000010242 00000 n 
+0000010476 00000 n 
+0000010703 00000 n 
+0000010932 00000 n 
+0000011137 00000 n 
+0000011341 00000 n 
+0000011616 00000 n 
+0000011872 00000 n 
+0000012159 00000 n 
+0000012442 00000 n 
+0000012693 00000 n 
+0000012979 00000 n 
+0000013201 00000 n 
+0000013377 00000 n 
+0000013563 00000 n 
+0000013749 00000 n 
+0000014031 00000 n 
+0000014295 00000 n 
+0000014557 00000 n 
+0000014820 00000 n 
+0000015082 00000 n 
+0000015345 00000 n 
+0000015608 00000 n 
+0000015867 00000 n 
+0000016126 00000 n 
+0000016389 00000 n 
+0000016652 00000 n 
+0000016915 00000 n 
+0000017177 00000 n 
+0000017439 00000 n 
+0000017702 00000 n 
+0000017964 00000 n 
+0000018227 00000 n 
+0000018489 00000 n 
+0000018752 00000 n 
+0000019100 00000 n 
+0000019363 00000 n 
+0000019625 00000 n 
+0000019885 00000 n 
+0000020148 00000 n 
+0000020411 00000 n 
+0000020673 00000 n 
+0000020936 00000 n 
+0000021196 00000 n 
+0000021458 00000 n 
+0000021720 00000 n 
+0000021983 00000 n 
+0000022245 00000 n 
+0000022504 00000 n 
+0000022767 00000 n 
+0000023087 00000 n 
+0000023294 00000 n 
+0000023364 00000 n 
+0000023645 00000 n 
+0000023770 00000 n 
+0000026543 00000 n 
+0000028980 00000 n 
+0000031457 00000 n 
+0000032787 00000 n 
+0000035580 00000 n 
+0000038358 00000 n 
+0000041147 00000 n 
+0000042910 00000 n 
+0000044750 00000 n 
+trailer
+<<
+/ID 
+[<e02c4e7ad722a264efd9db9c63956949><e02c4e7ad722a264efd9db9c63956949>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 97 0 R
+/Root 96 0 R
+/Size 109
+>>
+startxref
+45394
+%%EOF
