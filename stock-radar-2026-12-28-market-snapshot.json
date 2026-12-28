@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "captured_at_art": "2026-12-28T13:56:00-03:00",
+  "market_state": "OPEN — intraday snapshot, not regular close",
+  "source": "Yahoo Finance chart endpoints, 5d/1m",
+  "quotes_usd": {
+    "NVDA": 140.72500610351562,
+    "MU": 739.4625854492188,
+    "TSM": 344.17999267578125,
+    "ASML": 1384.1400146484375,
+    "AMD": 472.1000061035156,
+    "AVGO": 397.8500061035156,
+    "QQQ": 676.0850219726562,
+    "SPY": 737.2899780273438
+  },
+  "notes": [
+    "Prices are observed intraday values, not closing prices or executable broker quotes.",
+    "Do not infer causality from intraday moves alone."
+  ]
+}
